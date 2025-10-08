@@ -1,0 +1,29 @@
+GET http://localhost:5081/games
+
+###
+GET http://localhost:5081/games/3
+
+###
+POST http://localhost:5081/games
+Content-Type: application/json
+
+{
+    "name": "StickMan 3",
+    "genreId": 2,
+    "price": 65.99,
+    "releaseDate": "2000-09-09"
+}
+
+###
+PUT http://localhost:5081/games/3
+Content-Type: application/json
+
+{
+    "name": "StickMan 2",
+    "genreId": 3,
+    "price": 22.99,
+    "releaseDate": "1990-07-15"
+}
+
+###
+DELETE http://localhost:5081/games/7
